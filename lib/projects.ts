@@ -5,6 +5,7 @@ export interface Project {
     | "canopy"
     | "kisumu-health"
     | "vemi-logistics"
+    | "sidai-embroidery"
     | "vlc-logistics"
     | "ack-aqua-hub"
     | "demosh-designs"
@@ -91,6 +92,24 @@ export const projects: readonly Project[] = [
       "Shipper and carrier apps with checked carriers, bids, live trips, part loads, return loads, border papers and M-Pesa payouts, plus Android apps.",
     outcome:
       "Built and in testing with shippers and carriers before launch.",
+  },
+  {
+    slug: "sidai-embroidery",
+    eyebrow: "Embroidery studio website",
+    title: "Sidai Embroidery",
+    description:
+      "A five-page website for an embroidery studio in Narok that stitches names, logos and messages on Maasai fleece blankets, school badges, hotel linen and branded wear.",
+    href: "https://sidai-embroidery.vercel.app/",
+    domain: "sidai-embroidery.vercel.app",
+    media: "/projects/sidai-embroidery.webp",
+    mediaAlt: "Sidai Embroidery homepage with the headline Names, logos and messages, stitched to last",
+    mediaKind: "site",
+    tags: ["Website", "Workshop videos", "WhatsApp orders"],
+    challenge:
+      "Orders came in by WhatsApp with the details scattered across many messages, and new customers had nowhere to see the work.",
+    solution:
+      "Pages built from the owner's own photos and machine videos, and an order form that opens WhatsApp with the item, quantity, wording, colours and date already typed.",
+    outcome: "Live at sidai-embroidery.vercel.app, for a studio in Narok town.",
   },
   {
     slug: "vlc-logistics",

@@ -131,7 +131,7 @@ export function HomeApps() {
 
 /** The three newest client websites, with a link to the full Work page. */
 export function HomeWork() {
-  const recent = ["vlc-logistics", "ack-aqua-hub", "demosh-designs"].map(
+  const recent = ["sidai-embroidery", "vlc-logistics", "ack-aqua-hub"].map(
     (slug) => projects.find((p) => p.slug === slug)!
   );
   return (

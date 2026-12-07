@@ -131,6 +131,7 @@ function ProjectCard({
 const clientWork: Project["slug"][] = [
   "kisumu-health",
   "vemi-logistics",
+  "sidai-embroidery",
   "vlc-logistics",
   "ack-aqua-hub",
   "demosh-designs",

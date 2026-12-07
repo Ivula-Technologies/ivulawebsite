@@ -400,10 +400,10 @@ export const products: Product[] = [
     category: "Law firms",
     market: "Kenya first",
     tagline:
-      "Practice management for law firms: clients and KYC, conflict checks, matters, court diary, files and undertakings.",
+      "Practice management for law firms: clients and conflicts, matters, the court diary, fee notes, M-Pesa receipts and a client portal.",
     headline: "The whole law firm, in one secure system.",
     subhead:
-      "WakiliNivo brings client intake and KYC, conflict checks, matters, the court diary and bring-ups, physical files, safe custody, mail and undertakings into one platform built for how Kenyan firms work.",
+      "WakiliNivo brings clients and conflict checks, matters, the court diary, fee notes and M-Pesa receipts, the client account, staff and a client portal into one platform built for how Kenyan firms work.",
     accent: { from: "#14254a", to: "#c9a227" },
     icon: Scale,
     logo: "/brands/wakilinivo-icon.webp",
@@ -423,18 +423,13 @@ export const products: Product[] = [
     features: [
       {
         icon: Fingerprint,
-        title: "Clients and KYC",
-        description: "Intake with duplicate detection, KYC checklists, risk rating and PEP flags.",
-      },
-      {
-        icon: ShieldCheck,
-        title: "Conflict checks",
-        description: "Fuzzy matching on names, IDs and KRA PINs, with ethical walls and an audited override.",
+        title: "Clients, KYC and conflicts",
+        description: "Intake with KYC checklists and PEP flags, and conflict checks on names, IDs and KRA PINs.",
       },
       {
         icon: Briefcase,
-        title: "Matters",
-        description: "Templates for conveyancing, litigation, banking and debt recovery that set up the work.",
+        title: "Matters and file numbers",
+        description: "Your firm's own file numbers, matter templates that set up the work, and a view by department.",
       },
       {
         icon: CalendarClock,
@@ -442,14 +437,19 @@ export const products: Product[] = [
         description: "Court dates, cause lists, clash warnings and bring-ups that escalate on time.",
       },
       {
-        icon: FolderLock,
-        title: "Files and safe custody",
-        description: "Barcode file register, check-out history and a safe custody register.",
+        icon: Wallet,
+        title: "Fee notes, M-Pesa and client account",
+        description: "Fee notes on your letterhead, receipts matched from M-Pesa statements, and requisitions with approvals.",
       },
       {
-        icon: Mail,
-        title: "Mail and undertakings",
-        description: "Route incoming mail, diarise served documents and track undertakings to discharge.",
+        icon: Users,
+        title: "Client portal",
+        description: "Clients see where their matter is, what they owe and which documents you still need.",
+      },
+      {
+        icon: Smartphone,
+        title: "Staff, leave and the phone app",
+        description: "Leave with relievers, staff records and CPD, and an app that installs on any phone.",
       },
     ],
     steps: [

@@ -90,18 +90,6 @@
   ::selection {
     @apply bg-cyan-400/30 text-foreground;
   }
-
-  /* Lenis smooth scroll */
-  html.lenis,
-  html.lenis body {
-    height: auto;
-  }
-  .lenis.lenis-smooth {
-    scroll-behavior: auto !important;
-  }
-  .lenis.lenis-stopped {
-    overflow: hidden;
-  }
 }
 
 @layer components {
