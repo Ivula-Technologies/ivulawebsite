@@ -74,6 +74,8 @@
   }
   html {
     scroll-behavior: smooth;
+    /* Keep anchored sections clear of the sticky header. */
+    scroll-padding-top: 5.5rem;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     color-scheme: light;
@@ -89,18 +91,6 @@
   }
   ::selection {
     @apply bg-cyan-400/30 text-foreground;
-  }
-
-  /* Lenis smooth scroll */
-  html.lenis,
-  html.lenis body {
-    height: auto;
-  }
-  .lenis.lenis-smooth {
-    scroll-behavior: auto !important;
-  }
-  .lenis.lenis-stopped {
-    overflow: hidden;
   }
 }
 

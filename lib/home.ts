@@ -45,10 +45,10 @@ export const homeApps: HomeApp[] = [
     name: "WakiliNivo",
     kind: "Law firms in Kenya",
     description:
-      "Clients, matters, the court diary, fee notes, client accounts and staff in one system built for Kenyan practice.",
+      "Clients, matters, the court diary, fee notes, M-Pesa receipts, client accounts, leave and a client portal in one system built for Kenyan practice. Built with a Kenyan law firm, its first client.",
     price: "Early access",
     image: "/apps/wakilinivo.webp",
-    imageAlt: "WakiliNivo dashboard with today's diary, bring-ups and tasks (sample data)",
+    imageAlt: "WakiliNivo firm overview with open matters, today's diary, approvals and fees (sample data)",
     href: "/products/wakilinivo",
     linkLabel: "See WakiliNivo",
   },
