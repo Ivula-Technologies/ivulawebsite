@@ -74,8 +74,6 @@
   }
   html {
     scroll-behavior: smooth;
-    /* Keep anchored sections clear of the sticky header. */
-    scroll-padding-top: 5.5rem;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     color-scheme: light;
