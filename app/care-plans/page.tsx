@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import { ArrowRight, CalendarClock, Handshake, Mail } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
 import { SectionHeading } from "@/components/shared/section-heading";
@@ -11,12 +12,12 @@ import { CarePlanForm } from "@/components/care-plans/care-plan-form";
 import { careFaqs, careIncluded, careSteps } from "@/lib/care-plans";
 import { cta, site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Website Hosting & Care Plans",
   description:
     "Managed hosting, updates, backups, security and monthly edits for your business website, from $49 a month. Free migration and no long-term contract.",
   alternates: { canonical: "/care-plans" },
-};
+});
 
 const partnerMailto = `mailto:${site.contact.email}?subject=${encodeURIComponent(
   "White-label care plan partnership"

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -9,12 +10,12 @@ import { HostingPlans } from "@/components/hosting/hosting-plans";
 import { hostingIncluded } from "@/lib/offers";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Web Hosting",
   description:
     "Ivula Hosting: cPanel web hosting with free SSL, email, one-click WordPress and daily backups from $59 a year, or KES 2,999 a year with M-Pesa.",
   alternates: { canonical: "/hosting" },
-};
+});
 
 export default function HostingPage() {
   return (

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, CalendarClock, Quote } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -12,12 +13,12 @@ import { SpotlightCard } from "@/components/motion/spotlight-card";
 import { services, serviceValues } from "@/lib/content";
 import { cta } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Software Product & Automation Services",
   description:
     "Ivula Technologies provides product discovery, custom software, SaaS development, AI and workflow automation, cloud systems, APIs, and product optimization.",
   alternates: { canonical: "/services" },
-};
+});
 
 export default function ServicesPage() {
   return (

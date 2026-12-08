@@ -12,6 +12,9 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # One address for Google: send ivulatechnologies.com to www (the canonical host).
+  RewriteCond %{HTTP_HOST} ^ivulatechnologies\.com$ [NC]
+  RewriteRule ^(.*)$ https://www.ivulatechnologies.com/$1 [R=301,L]
   RewriteRule ^products/cannopy/?$ /products/canopy/ [R=301,L]
   RewriteRule ^products/leadfast/?$ /products/ [R=301,L]
 </IfModule>
