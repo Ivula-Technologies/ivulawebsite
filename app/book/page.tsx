@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import { Suspense } from "react";
 import { PageHero } from "@/components/shared/page-hero";
 import { BookCall, BookCallFromQuery } from "@/components/booking/book-call";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Book a call",
   description:
     "Book a free one-on-one Google Meet call with Bius, founder of Ivula Technologies, about any Ivula product, a custom build, hosting or a partnership.",
   alternates: { canonical: "/book" },
-};
+});
 
 export default function BookPage() {
   return (

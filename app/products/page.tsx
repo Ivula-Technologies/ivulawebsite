@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
 import { ProductsSection } from "@/components/sections/products-section";
 import { Button } from "@/components/ui/button";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Products",
   description:
     "The Ivula product family: Canopy for churches and nonprofits, ShelfKeeper for homeschooling families, ProposalKit for freelancers and WakiliNivo for law firms.",
   alternates: { canonical: "/products" },
-};
+});
 
 export default function ProductsPage() {
   return (

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -6,12 +7,12 @@ import { WorkGrid } from "@/components/sections/selected-work";
 import { HomeCta } from "@/components/home/home";
 import { Button } from "@/components/ui/button";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Our work",
   description:
     "Websites, apps and platforms Ivula has built for clients: Vemi Logistics, VLC Logistics, ACK Aqua Hub, Demosh Designs, JENIQA Advisory, Code Joy Academy and more.",
   alternates: { canonical: "/work" },
-};
+});
 
 export default function WorkPage() {
   return (

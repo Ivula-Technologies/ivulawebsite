@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -10,12 +11,12 @@ import { Founder } from "@/components/sections/founder";
 import { dreams, journey, values } from "@/lib/company";
 import { cta } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "About Ivula",
   description:
     "Ivula Technologies' vision, mission and values, everything we have built since 2022, and the dreams we are working toward.",
   alternates: { canonical: "/about" },
-};
+});
 
 export default function AboutPage() {
   return (

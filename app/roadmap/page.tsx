@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, Mail } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -6,12 +7,12 @@ import { Button } from "@/components/ui/button";
 import { RoadmapBoard } from "@/components/sections/roadmap-board";
 import { cta } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Roadmap",
   description:
     "What Ivula Technologies has shipped across Canopy, ShelfKeeper, ProposalKit, WakiliNivo and Ivula Hosting, and what we are building next.",
   alternates: { canonical: "/roadmap" },
-};
+});
 
 export default function RoadmapPage() {
   return (

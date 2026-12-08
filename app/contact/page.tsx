@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, CalendarClock, Code2, Handshake, MessageSquare } from "lucide-react";
 import { WhatsAppLogo } from "@/components/shared/whatsapp";
@@ -12,12 +13,12 @@ import { ProjectBriefForm } from "@/components/lead/project-brief-form";
 import { faqs } from "@/lib/content";
 import { cta, site, whatsappHref } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Contact",
   description:
     "Contact Ivula Technologies to discuss custom software, AI and workflow automation, product development, or an Ivula Canopy demo.",
   alternates: { canonical: "/contact" },
-};
+});
 
 const reasons = [
   {

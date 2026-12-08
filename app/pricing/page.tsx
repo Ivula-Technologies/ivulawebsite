@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withShare } from "@/lib/seo";
 import Link from "next/link";
 import { ArrowRight, CalendarClock, Check, CreditCard, RefreshCcw, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
@@ -14,12 +15,12 @@ import { hostingPlans } from "@/lib/offers";
 import { cta, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withShare({
   title: "Pricing",
   description:
     "Every Ivula price in one place: Canopy, ProposalKit, ShelfKeeper, WakiliNivo, custom builds, care plans and web hosting. Free trials, no card needed.",
   alternates: { canonical: "/pricing" },
-};
+});
 
 const promises = [
   {
