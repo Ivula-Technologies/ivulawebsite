@@ -113,7 +113,7 @@ const organizationJsonLd = {
     name: "Nairobi, Kenya",
   },
   email: site.contact.email,
-  sameAs: [site.social.linkedin],
+  sameAs: [site.social.linkedin, site.social.facebook],
   knowsAbout: [
     "Custom software development",
     "SaaS product development",

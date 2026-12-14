@@ -95,6 +95,12 @@ export function Footer() {
             >
               LinkedIn
             </a>
+            <a
+              href={site.social.facebook}
+              className="transition-colors hover:text-foreground"
+            >
+              Facebook
+            </a>
           </div>
         </div>
       </div>
