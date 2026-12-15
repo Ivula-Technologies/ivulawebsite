@@ -122,11 +122,7 @@ export default function WebsitesPage() {
                     <a href="/care-plans" className="font-semibold text-foreground underline underline-offset-4">
                       Care Plan from ${websitePackage.hostingFrom} a month
                     </a>
-                    , or{" "}
-                    <a href="/hosting" className="font-semibold text-foreground underline underline-offset-4">
-                      Ivula Hosting
-                    </a>{" "}
-                    from $59 a year, or take the files and host them anywhere.
+                    , or take the files and host them anywhere.
                   </p>
                 </div>
               </div>
