@@ -15,6 +15,7 @@ export const site = {
   },
   social: {
     linkedin: "https://www.linkedin.com/company/ivula-technologies-ltd",
+    facebook: "https://www.facebook.com/profile.php?id=61597247546756",
   },
   /**
    * Lead capture. The site is a static export, so the project brief form
@@ -59,6 +60,7 @@ export const footerNav = {
     { title: "How we work", href: "/#approach" },
     { title: "FAQ", href: "/#faq" },
     { title: "LinkedIn", href: site.social.linkedin },
+    { title: "Facebook", href: site.social.facebook },
   ],
 } as const;
 
