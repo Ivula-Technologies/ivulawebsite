@@ -37,7 +37,7 @@ export const homeApps: HomeApp[] = [
       "Businesses post a load, verified truck owners bid, and the trip is paid by M-Pesa and followed on a map. Web and Android.",
     image: "/apps/vemi.webp",
     imageAlt: "Vemi Logistics home screen: Book a verified truck in minutes, not days",
-    href: "https://vemi-logistics.vercel.app/",
+    href: "https://vemi.ivulatechnologies.com/",
     linkLabel: "Open Vemi",
     external: true,
   },

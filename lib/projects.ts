@@ -80,8 +80,8 @@ export const projects: readonly Project[] = [
     title: "Vemi Logistics",
     description:
       "A marketplace where businesses book verified trucks across East Africa, compare bids, pay by M-Pesa and follow the load on a map.",
-    href: "https://vemi-logistics.vercel.app/",
-    domain: "vemi-logistics.vercel.app",
+    href: "https://vemi.ivulatechnologies.com/",
+    domain: "vemi.ivulatechnologies.com",
     media: "/projects/vemi-logistics.webp",
     mediaAlt: "Vemi Logistics homepage with the headline Book a verified truck in minutes, not days",
     mediaKind: "site",
