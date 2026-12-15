@@ -64,7 +64,7 @@ export const roadmap: RoadmapItem[] = [
   {
     title: "Self-serve hosting with M-Pesa",
     product: "Ivula Hosting",
-    description: "Order cPanel hosting online and pay by card in USD or M-Pesa in KES.",
+    description: "Order cPanel hosting online and pay by M-Pesa, with your account set up automatically.",
     stage: "building",
   },
   {

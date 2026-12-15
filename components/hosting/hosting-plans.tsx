@@ -1,49 +1,19 @@
-"use client";
-
-import * as React from "react";
+import Link from "next/link";
 import { Check } from "lucide-react";
-import { hostingPlans, type Currency } from "@/lib/offers";
+import { domainPrices, hostingPlans } from "@/lib/offers";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
-/** Self-serve hosting plans with a USD / KES (M-Pesa) switch. */
+/** Ivula Hosting plans in KES, matching hosting.ivulatechnologies.com. */
 export function HostingPlans() {
-  const [currency, setCurrency] = React.useState<Currency>("usd");
-
   return (
-    <div className="mx-auto max-w-5xl">
-      <div className="flex justify-center">
-        <div
-          className="inline-flex rounded-full border border-border bg-card p-1 shadow-soft"
-          role="radiogroup"
-          aria-label="Currency"
-        >
-          {(
-            [
-              { id: "usd", label: "US dollars (card)" },
-              { id: "kes", label: "Kenya shillings (M-Pesa)" },
-            ] as const
-          ).map((option) => (
-            <button
-              key={option.id}
-              type="button"
-              role="radio"
-              aria-checked={currency === option.id}
-              onClick={() => setCurrency(option.id)}
-              className={cn(
-                "rounded-full px-4 py-2 text-sm font-semibold transition-colors",
-                currency === option.id
-                  ? "bg-navy-900 text-white dark:bg-white dark:text-navy-900"
-                  : "text-muted-foreground hover:text-foreground"
-              )}
-            >
-              {option.label}
-            </button>
-          ))}
-        </div>
-      </div>
+    <div className="mx-auto max-w-6xl">
+      <p className="mx-auto max-w-2xl text-center text-sm text-muted-foreground">
+        Every price is for a full year, includes VAT, and stays the same when you renew. No
+        setup fees. You pay once a year by M-Pesa.
+      </p>
 
-      <div className="mt-10 grid gap-6 md:grid-cols-3">
+      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {hostingPlans.map((plan) => (
           <div
             key={plan.name}
@@ -52,19 +22,30 @@ export function HostingPlans() {
               plan.featured ? "border-cyan-500/40 shadow-glow" : "border-border"
             )}
           >
+            {plan.featured && (
+              <span className="mb-3 w-fit rounded-full bg-cyan-500/10 px-3 py-1 text-xs font-semibold text-cyan-700 dark:text-cyan-400">
+                Best for a new website
+              </span>
+            )}
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-muted-foreground">
               {plan.name}
             </p>
-            <p className="mt-4 font-display text-4xl font-bold tracking-tight">
-              {plan.price[currency]}
+            <p className="mt-1 min-h-10 text-sm text-muted-foreground">{plan.note}</p>
+            <p className="mt-4 font-display text-3xl font-bold tracking-tight">
+              {plan.price}
               <span className="text-base font-medium text-muted-foreground">/yr</span>
             </p>
             <p className="mt-1 text-xs text-muted-foreground">
-              {currency === "usd"
-                ? `or ${plan.monthlyUsd}/mo billed monthly`
-                : "Paid yearly with M-Pesa"}
+              Renews at {plan.price}.
+              {plan.domain ? " Cheaper than Starter plus a domain." : ""}
             </p>
             <ul className="mt-6 flex flex-1 flex-col gap-3 text-sm">
+              {plan.domain && (
+                <li className="flex gap-2.5">
+                  <Check className="mt-0.5 size-4 shrink-0 text-cyan-500" />
+                  {plan.domain} domain in your name
+                </li>
+              )}
               <li className="flex gap-2.5">
                 <Check className="mt-0.5 size-4 shrink-0 text-cyan-500" />
                 {plan.sites === 1 ? "1 website" : `${plan.sites} websites`}
@@ -75,11 +56,21 @@ export function HostingPlans() {
               </li>
               <li className="flex gap-2.5">
                 <Check className="mt-0.5 size-4 shrink-0 text-cyan-500" />
-                Same price at renewal
+                {plan.email} email accounts
               </li>
+              <li className="flex gap-2.5">
+                <Check className="mt-0.5 size-4 shrink-0 text-cyan-500" />
+                Free move from your old host: {plan.migration.toLowerCase()}
+              </li>
+              {plan.support === "Priority" && (
+                <li className="flex gap-2.5">
+                  <Check className="mt-0.5 size-4 shrink-0 text-cyan-500" />
+                  Priority support
+                </li>
+              )}
             </ul>
             <a
-              href={site.hosting}
+              href={`${site.hosting}/#order`}
               className={cn(
                 "mt-8 inline-flex h-11 items-center justify-center rounded-full px-5 text-sm font-semibold transition-colors",
                 plan.featured
@@ -87,10 +78,31 @@ export function HostingPlans() {
                   : "border border-border hover:bg-secondary"
               )}
             >
-              Get {plan.name}
+              Order {plan.name === "Hosting + domain" ? "hosting + domain" : plan.name}
             </a>
           </div>
         ))}
+      </div>
+
+      <div className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-2 text-center text-sm text-muted-foreground">
+        <p>
+          Domains on their own:{" "}
+          {domainPrices.map((d, i) => (
+            <span key={d.ending}>
+              {i > 0 && ", "}
+              <code className="font-semibold text-foreground">{d.ending}</code> {d.price} a year
+            </span>
+          ))}
+          . Already have a domain? Point it to any plan.
+        </p>
+        <p>
+          Outside Kenya? Hosting is paid in KES by M-Pesa. US businesses can have us host and
+          look after their site on a{" "}
+          <Link href="/care-plans" className="font-semibold text-foreground underline underline-offset-4">
+            Care Plan
+          </Link>
+          .
+        </p>
       </div>
     </div>
   );

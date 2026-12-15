@@ -13,7 +13,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = withShare({
   title: "Web Hosting",
   description:
-    "Ivula Hosting: cPanel web hosting with free SSL, email, one-click WordPress and daily backups from $59 a year, or KES 2,999 a year with M-Pesa.",
+    "Ivula Hosting: cPanel hosting plus a .co.ke or .com domain for KES 3,999 a year, with 5 email accounts, free SSL and daily backups. Pay by M-Pesa.",
   alternates: { canonical: "/hosting" },
 });
 
@@ -25,11 +25,11 @@ export default function HostingPage() {
         eyebrow="Ivula Hosting"
         title={
           <>
-            Honest web hosting,{" "}
-            <span className="text-gradient">same price every year.</span>
+            Hosting and your own domain,{" "}
+            <span className="text-gradient">KES 3,999 a year.</span>
           </>
         }
-        description="cPanel hosting with free SSL, business email, one-click WordPress and daily backups. Pay by card in US dollars or with M-Pesa in Kenya shillings. Ivula Hosting is part of Ivula Technologies and runs at hosting.ivulatechnologies.com."
+        description="One website on cPanel, a .co.ke or .com domain registered in your name, 5 email accounts, free SSL and daily backups. You pay once a year by M-Pesa, and the price stays the same when you renew. Ivula Hosting is part of Ivula Technologies and runs at hosting.ivulatechnologies.com."
       >
         <Button asChild variant="gradient" size="xl">
           <a href={site.hosting}>

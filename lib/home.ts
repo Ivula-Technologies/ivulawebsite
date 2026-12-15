@@ -115,8 +115,8 @@ export const homeServices: HomeService[] = [
   },
   {
     name: "We host your website",
-    description: "Ivula Hosting gives you cPanel hosting with free SSL and email. Pay by card, or by M-Pesa in Kenya.",
-    price: "From KES 2,999/yr",
+    description: "Ivula Hosting gives you cPanel hosting and a .co.ke or .com domain, with free SSL and email. Pay once a year by M-Pesa.",
+    price: "KES 3,999/yr with a domain",
     image: "/video/servers-poster.webp",
     imageAlt: "Server racks with blinking lights",
     href: "/hosting",
