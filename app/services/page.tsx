@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import { withShare } from "@/lib/seo";
 import Link from "next/link";
-import { ArrowRight, CalendarClock, HeartPulse, Quote } from "lucide-react";
+import {
+  ArrowRight,
+  CalendarClock,
+  HeartPulse,
+  Quote,
+  Satellite,
+  ShieldCheck,
+} from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
@@ -19,6 +26,33 @@ export const metadata: Metadata = withShare({
     "Ivula Technologies provides product discovery, custom software, SaaS development, AI and workflow automation, cloud systems, APIs, and product optimization.",
   alternates: { canonical: "/services" },
 });
+
+const specialistSolutions = [
+  {
+    title: "Digital health for clinics, hospitals and NGOs",
+    description:
+      "Shared patient records with medicine tracking, and health education videos that providers send to patients by WhatsApp or email.",
+    href: "/digital-health",
+    label: "See health solutions",
+    icon: HeartPulse,
+  },
+  {
+    title: "Starlink for schools",
+    description:
+      "We help schools, clinics and small businesses get online with Starlink where fibre doesn't reach, with Code Joy Academy lessons on top.",
+    href: "/starlink",
+    label: "See Starlink",
+    icon: Satellite,
+  },
+  {
+    title: "Software for security companies",
+    description:
+      "Job cards and maintenance contracts for technicians, plus tools for CCTV, access control, fire alarms, electric fences and guard patrols.",
+    href: "/security-solutions",
+    label: "See security solutions",
+    icon: ShieldCheck,
+  },
+] as const;
 
 export default function ServicesPage() {
   return (
@@ -73,31 +107,29 @@ export default function ServicesPage() {
             })}
           </RevealGroup>
 
-          {/* Digital health callout */}
-          <Reveal direction="up" className="mt-10">
-            <div className="mx-auto flex max-w-5xl flex-col gap-6 rounded-3xl border border-cyan-500/30 bg-card p-8 shadow-glow sm:p-10 md:flex-row md:items-center md:justify-between">
-              <div className="flex gap-5">
-                <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-navy-900 text-white dark:bg-white dark:text-navy-900">
-                  <HeartPulse className="size-6" />
-                </span>
-                <div>
-                  <h2 className="font-display text-2xl font-bold">
-                    Digital health for clinics, hospitals and NGOs
-                  </h2>
-                  <p className="mt-2 max-w-xl text-muted-foreground">
-                    Shared patient records with medicine tracking, and health
-                    education videos that providers send to patients by
-                    WhatsApp or email.
-                  </p>
+          {/* Specialist solutions callouts */}
+          <RevealGroup className="mx-auto mt-10 flex max-w-5xl flex-col gap-6">
+            {specialistSolutions.map(({ title, description, href, label, icon: Icon }) => (
+              <RevealItem key={href}>
+                <div className="flex flex-col gap-6 rounded-3xl border border-cyan-500/30 bg-card p-8 shadow-glow sm:p-10 md:flex-row md:items-center md:justify-between">
+                  <div className="flex gap-5">
+                    <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-navy-900 text-white dark:bg-white dark:text-navy-900">
+                      <Icon className="size-6" />
+                    </span>
+                    <div>
+                      <h2 className="font-display text-2xl font-bold">{title}</h2>
+                      <p className="mt-2 max-w-xl text-muted-foreground">{description}</p>
+                    </div>
+                  </div>
+                  <Button asChild variant="outline" size="lg" className="w-fit shrink-0">
+                    <Link href={href}>
+                      {label} <ArrowRight className="size-4" />
+                    </Link>
+                  </Button>
                 </div>
-              </div>
-              <Button asChild variant="outline" size="lg" className="w-fit shrink-0">
-                <Link href="/digital-health">
-                  See health solutions <ArrowRight className="size-4" />
-                </Link>
-              </Button>
-            </div>
-          </Reveal>
+              </RevealItem>
+            ))}
+          </RevealGroup>
         </div>
       </section>
 
