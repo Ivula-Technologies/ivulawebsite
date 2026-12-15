@@ -80,8 +80,8 @@ export function VideoBackground({
         className={cn(
           "absolute inset-0",
           overlay === "left"
-            ? "bg-gradient-to-r from-navy-950/90 via-navy-950/65 to-navy-950/35"
-            : "bg-[radial-gradient(ellipse_at_center,rgba(7,12,29,0.88)_0%,rgba(7,12,29,0.7)_45%,rgba(7,12,29,0.35)_100%)]"
+            ? "bg-gradient-to-r from-navy-950/95 via-navy-950/80 to-navy-950/40"
+            : "bg-[radial-gradient(ellipse_at_center,rgba(7,12,29,0.94)_0%,rgba(7,12,29,0.82)_45%,rgba(7,12,29,0.45)_100%)]"
         )}
       />
       <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-navy-950/80 to-transparent" />

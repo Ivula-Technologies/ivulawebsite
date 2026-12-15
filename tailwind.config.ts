@@ -104,7 +104,7 @@ const config: Config = {
       },
       backgroundImage: {
         "brand-gradient":
-          "linear-gradient(135deg, hsl(var(--primary)) 0%, #3450a8 45%, #06b0d4 100%)",
+          "linear-gradient(135deg, #1f2f66 0%, #3450a8 45%, #06b0d4 100%)",
         "aurora":
           "radial-gradient(40% 60% at 20% 20%, rgba(34,205,238,0.35) 0%, transparent 60%), radial-gradient(50% 60% at 80% 30%, rgba(80,109,194,0.45) 0%, transparent 55%), radial-gradient(60% 70% at 50% 90%, rgba(6,176,212,0.3) 0%, transparent 60%)",
       },
