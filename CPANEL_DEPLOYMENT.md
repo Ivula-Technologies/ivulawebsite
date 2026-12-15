@@ -1,8 +1,49 @@
 # cPanel deployment
 
+## Deploy from GitHub (recommended)
+
+Every merge to `main` is built by GitHub Actions (the CI workflow) and committed
+to the `cpanel-deploy` branch: the built site in `site/` and a `.cpanel.yml`
+that copies it into `public_html`. cPanel pulls that branch, so there is no zip
+to upload.
+
+### One-time setup (about 5 minutes)
+
+1. cPanel → **Git™ Version Control** → **Create**.
+2. Turn **Clone a Repository** on and fill in:
+   - Clone URL: `https://github.com/Ivula-Technologies/ivulawebsite.git`
+     (public repo, so no key is needed)
+   - Repository Path: `repositories/ivulawebsite` (outside `public_html`)
+   - Repository Name: `ivulawebsite`
+3. Click **Create** and wait for the clone to finish.
+4. **Manage** → **Basic Information** → **Checked-Out Branch**: choose
+   `cpanel-deploy` and click **Update**.
+5. **Pull or Deploy** → **Deploy HEAD Commit**.
+
+### Each update after a merge
+
+cPanel → **Git™ Version Control** → **Manage** (ivulawebsite) → **Pull or
+Deploy** → **Update from Remote**, then **Deploy HEAD Commit**. Check that the
+**Last Deployment Information** shows the newest "Build of …" commit.
+
+Wait for the green CI run on `main` (a few minutes after the merge) before
+updating, or cPanel pulls the previous build.
+
+### Notes
+
+- The deploy copies files over the live site and never deletes anything, so
+  other folders in `public_html` are safe. Old `_next/` files from earlier
+  builds stay behind; they are unused and harmless.
+- If a deploy shows an error about `DEPLOYPATH`, edit `deploy/cpanel.yml` to
+  use the full path, e.g. `/home/<cpanel user>/public_html/`.
+- To deploy a build by hand instead, the steps below still work: download the
+  `ivulawebsite-cpanel` artifact from the CI run, or build locally.
+
+## Manual upload
+
 This site is configured as a static Next.js export for standard cPanel/Apache hosting.
 
-## Build
+### Build
 
 Use Node.js 20 or newer.
 
@@ -13,7 +54,7 @@ npm run build
 
 A successful build creates an `out/` directory.
 
-## Upload to cPanel
+### Upload to cPanel
 
 1. In cPanel, open **File Manager**.
 2. Open the document root for `ivulatechnologies.com` (normally `public_html/`, unless the domain is configured with a different document root).

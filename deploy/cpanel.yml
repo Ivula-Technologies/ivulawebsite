@@ -1,0 +1,10 @@
+# cPanel Git Version Control deploy file for ivulatechnologies.com.
+# The CI workflow copies this to .cpanel.yml at the root of the cpanel-deploy
+# branch, next to site/ (the built out/ folder). In cPanel: Git Version
+# Control -> Manage -> Pull or Deploy -> Update from Remote, then Deploy HEAD
+# Commit. Files are copied over the live site; nothing is deleted.
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH="$HOME/public_html/"
+    - /bin/cp -R site/. "$DEPLOYPATH"

@@ -1,7 +1,9 @@
 name: CI
 
 # Lint, typecheck and build every PR, and publish the cPanel upload package
-# (the contents of out/) as a downloadable artifact.
+# (the contents of out/) as a downloadable artifact. On main, the build is also
+# committed to the cpanel-deploy branch, which cPanel Git Version Control pulls
+# and copies into public_html (see CPANEL_DEPLOYMENT.md).
 on:
   pull_request:
   push:
@@ -33,3 +35,28 @@ jobs:
           path: out/
           include-hidden-files: true
           retention-days: 30
+
+  publish:
+    # Commit the build to cpanel-deploy so cPanel can pull it. New commits on
+    # top, never a force-push: cPanel's "Update from Remote" is a plain pull.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: cpanel-deploy
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: deploy
+          path: repo
+      - uses: actions/download-artifact@v4
+        with:
+          name: ivulawebsite-cpanel
+          path: out
+      - name: Commit the build to cpanel-deploy
+        env:
+          TOKEN: ${{ github.token }}
+        run: bash repo/deploy/publish.sh out repo/deploy/cpanel.yml "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "${GITHUB_SHA}"
