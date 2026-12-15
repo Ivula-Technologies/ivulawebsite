@@ -3,4 +3,4 @@
 :HL["/_next/static/media/sora_latin_wght_normal-s.p.2o7d_x-bmx02y.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"digital-health","h":64,"c":"$Q2"}]]
-0:{"b":"MYlbVDCsCNlaZfmUSz8hS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"tJt9PKimagTa_e-hxDjo2","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
