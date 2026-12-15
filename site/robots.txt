@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.ivulatechnologies.com
+Sitemap: https://www.ivulatechnologies.com/sitemap.xml
