@@ -63,64 +63,100 @@ export const offers: Offer[] = [
     name: "Ivula Hosting",
     status: "early-access",
     audience: "Do-it-yourself site owners",
-    price: "From $59/yr",
-    priceNote: "Or KES 2,999/yr with M-Pesa",
+    price: "KES 3,999/yr",
+    priceNote: "Hosting and a .co.ke or .com domain, paid by M-Pesa",
     description:
       "Fast cPanel hosting with free SSL, email and one-click WordPress, at the same honest price every year you renew.",
     points: [
       "cPanel, free SSL and business email",
       "One-click WordPress and daily backups",
-      "Pay by card in USD or M-Pesa in KES",
+      "Pay once a year by M-Pesa, same price at renewal",
     ],
     href: "/hosting",
     cta: "See hosting plans",
   },
 ];
 
-export type Currency = "usd" | "kes";
-
 export interface HostingPlan {
   name: string;
+  note: string;
+  /** Yearly price in KES, VAT included. Renews at the same price. */
+  price: string;
   sites: number;
   disk: string;
-  price: Record<Currency, string>;
-  monthlyUsd: string;
+  email: string;
+  /** Domain ending(s) included, if any. */
+  domain?: string;
+  migration: string;
+  support: string;
   featured?: boolean;
 }
 
-/** Self-serve Ivula Hosting plans. Prices must match the Boche repo README. */
+/**
+ * Ivula Hosting plans, exactly as on hosting.ivulatechnologies.com (Boche repo,
+ * site/index.html and README). Hosting is sold in KES with M-Pesa only; US
+ * visitors are pointed to Care Plans.
+ */
 export const hostingPlans: HostingPlan[] = [
   {
-    name: "Starter",
+    name: "Hosting + domain",
+    note: "Starter hosting and a new domain",
+    price: "KES 3,999",
     sites: 1,
     disk: "5 GB",
-    price: { usd: "$59", kes: "KES 2,999" },
-    monthlyUsd: "$7",
-  },
-  {
-    name: "Business",
-    sites: 3,
-    disk: "15 GB",
-    price: { usd: "$119", kes: "KES 4,999" },
-    monthlyUsd: "$13",
+    email: "5",
+    domain: ".co.ke or .com",
+    migration: "1 site",
+    support: "Email, 1 business day",
     featured: true,
   },
   {
+    name: "Starter",
+    note: "For one website, with a domain you already own",
+    price: "KES 2,999",
+    sites: 1,
+    disk: "5 GB",
+    email: "5",
+    migration: "1 site",
+    support: "Email, 1 business day",
+  },
+  {
+    name: "Business",
+    note: "For a few sites and a team on email",
+    price: "KES 4,999",
+    sites: 3,
+    disk: "15 GB",
+    email: "25",
+    migration: "All sites",
+    support: "Email, 1 business day",
+  },
+  {
     name: "Pro",
+    note: "For agencies, schools and NGOs",
+    price: "KES 9,999",
     sites: 10,
     disk: "30 GB",
-    price: { usd: "$199", kes: "KES 9,999" },
-    monthlyUsd: "$22",
+    email: "Unlimited",
+    migration: "All sites",
+    support: "Priority",
   },
 ];
 
+/** Domain prices on hosting.ivulatechnologies.com, per year. */
+export const domainPrices = [
+  { ending: ".co.ke", price: "KES 1,200" },
+  { ending: ".com", price: "KES 2,100" },
+] as const;
+
 export const hostingIncluded = [
   "cPanel control panel",
-  "Free SSL on every domain",
-  "Business email accounts",
-  "One-click WordPress (Softaculous)",
+  "Free SSL certificates",
+  "Business email",
   "Daily backups",
-  "Cloudflare CDN",
-  "Ticket support, answered within one business day",
+  "One-click WordPress",
+  "Isolated accounts",
+  "Cloudflare in front",
+  "99.9% uptime target",
+  "Node.js apps",
   "Same price when you renew",
 ] as const;

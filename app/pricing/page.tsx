@@ -269,25 +269,25 @@ export default function PricingPage() {
                 <h3 className="mt-2 font-display text-2xl font-bold">cPanel web hosting</h3>
                 <ul className="mt-6 divide-y divide-border rounded-2xl border border-border">
                   {hostingPlans.map((plan) => (
-                    <li key={plan.name} className="flex items-center justify-between gap-4 px-4 py-3">
-                      <div className="min-w-0">
-                        <p className="font-semibold">{plan.name}</p>
+                    <li key={plan.name} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-4 py-3">
+                      <div className="min-w-[9rem] flex-1">
+                        <p className="whitespace-nowrap font-semibold">{plan.name}</p>
                         <p className="text-sm text-muted-foreground">
+                          {plan.domain ? "Domain included, " : ""}
                           {plan.sites} {plan.sites === 1 ? "site" : "sites"}, {plan.disk}
                         </p>
                       </div>
                       <div className="shrink-0 text-right">
-                        <p className="font-display text-xl font-bold">
-                          {plan.price.usd}
+                        <p className="whitespace-nowrap font-display text-lg font-bold">
+                          {plan.price}
                           <span className="text-sm font-medium text-muted-foreground">/yr</span>
                         </p>
-                        <p className="text-xs text-muted-foreground">{plan.price.kes}/yr</p>
                       </div>
                     </li>
                   ))}
                 </ul>
                 <p className="mt-4 flex-1 text-sm text-muted-foreground">
-                  Free SSL, business email and daily backups. Pay by card, or with M-Pesa in Kenya.
+                  Free SSL, business email and daily backups. Paid yearly by M-Pesa, VAT included, same price at renewal.
                 </p>
                 <Button asChild variant="outline" size="lg" className="mt-8">
                   <a href={site.hosting}>Order hosting</a>
