@@ -17,6 +17,7 @@ const topics: Record<string, string> = {
   wakilinivo: "WakiliNivo",
   hosting: "Ivula Hosting",
   "care-plans": "Care Plans",
+  websites: "a small business website",
   studio: "a custom software project",
   health: "digital health solutions",
   starlink: "Starlink for your school or site",
