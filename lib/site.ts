@@ -70,6 +70,8 @@ export const footerNav = {
     { title: "Ivula Studio", href: "/services" },
     { title: "Small business websites", href: "/websites" },
     { title: "Digital Health", href: "/digital-health" },
+    { title: "Starlink for schools", href: "/starlink" },
+    { title: "Security solutions", href: "/security-solutions" },
     { title: "Care Plans", href: "/care-plans" },
     { title: "Ivula Hosting", href: "/hosting" },
     { title: "All pricing", href: "/pricing" },
