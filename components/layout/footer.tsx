@@ -7,7 +7,7 @@ import { site, footerNav, cta } from "@/lib/site";
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="relative mt-24 border-t border-border bg-secondary/30">
+    <footer className="relative border-t border-border bg-secondary/30">
       <div className="container-wide py-16">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div className="flex flex-col gap-5">
