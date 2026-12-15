@@ -18,6 +18,7 @@ const topics: Record<string, string> = {
   hosting: "Ivula Hosting",
   "care-plans": "Care Plans",
   studio: "a custom software project",
+  health: "digital health solutions",
 };
 
 const expectations = [
