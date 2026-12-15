@@ -68,6 +68,7 @@ export const footerNav = {
   ],
   Services: [
     { title: "Ivula Studio", href: "/services" },
+    { title: "Small business websites", href: "/websites" },
     { title: "Care Plans", href: "/care-plans" },
     { title: "Ivula Hosting", href: "/hosting" },
     { title: "All pricing", href: "/pricing" },

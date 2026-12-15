@@ -138,6 +138,10 @@ $labels = [
     'plan' => 'Plan',
     'platform' => 'Platform',
     'sites' => 'Number of sites',
+    'business' => 'Business',
+    'phone' => 'Phone',
+    'location' => 'Location',
+    'presence' => 'Online today',
     'source' => 'Sent from page',
 ];
 $lines = [];

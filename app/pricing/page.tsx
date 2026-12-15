@@ -12,6 +12,7 @@ import { StatusBadge } from "@/components/product/status-badge";
 import { products } from "@/lib/products";
 import { carePlans } from "@/lib/care-plans";
 import { hostingPlans } from "@/lib/offers";
+import { websitePackage } from "@/lib/website-package";
 import { cta, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -167,11 +168,11 @@ export default function PricingPage() {
         <div className="container-wide">
           <SectionHeading
             eyebrow="Services and hosting"
-            title="Custom builds, website care and hosting"
+            title="Custom builds, websites, care and hosting"
             description="The same team that builds our products builds, looks after and hosts yours."
           />
 
-          <div className="mx-auto mt-12 grid max-w-6xl gap-6 lg:grid-cols-3">
+          <div className="mx-auto mt-12 grid max-w-7xl gap-6 md:grid-cols-2 xl:grid-cols-4">
             <Reveal direction="up" className="h-full">
               <div className="flex h-full flex-col rounded-[2rem] border border-cyan-500/30 bg-card p-6 shadow-soft sm:p-8">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-700 dark:text-cyan-400">
@@ -196,6 +197,37 @@ export default function PricingPage() {
                 </ul>
                 <Button asChild variant="gradient" size="lg" className="mt-8">
                   <Link href={cta.projectHref}>{cta.projectLabel}</Link>
+                </Button>
+              </div>
+            </Reveal>
+
+            <Reveal direction="up" delay={0.03} className="h-full">
+              <div className="flex h-full flex-col rounded-[2rem] border border-border bg-card p-6 shadow-soft sm:p-8">
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-cyan-700 dark:text-cyan-400">
+                  Small business websites
+                </p>
+                <h3 className="mt-2 font-display text-2xl font-bold">{websitePackage.name}</h3>
+                <p className="mt-4 font-display text-4xl font-bold">
+                  ${websitePackage.price}
+                  <span className="text-base font-medium text-muted-foreground"> one time</span>
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Fixed price, {websitePackage.depositPercent}% to start
+                </p>
+                <ul className="mt-6 flex-1 space-y-3 text-sm">
+                  {[
+                    `Up to ${websitePackage.pages} pages, written for you`,
+                    `Live in ${websitePackage.businessDays} business days`,
+                    "You own the site and the domain",
+                  ].map((point) => (
+                    <li key={point} className="flex gap-2">
+                      <Check className="mt-0.5 size-4 shrink-0 text-cyan-500" />
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+                <Button asChild variant="outline" size="lg" className="mt-8">
+                  <Link href="/websites">See the website package</Link>
                 </Button>
               </div>
             </Reveal>
