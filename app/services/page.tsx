@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { withShare } from "@/lib/seo";
 import Link from "next/link";
-import { ArrowRight, CalendarClock, Quote } from "lucide-react";
+import { ArrowRight, CalendarClock, HeartPulse, Quote } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { Reveal, RevealGroup, RevealItem } from "@/components/motion/reveal";
@@ -72,6 +72,32 @@ export default function ServicesPage() {
               );
             })}
           </RevealGroup>
+
+          {/* Digital health callout */}
+          <Reveal direction="up" className="mt-10">
+            <div className="mx-auto flex max-w-5xl flex-col gap-6 rounded-3xl border border-cyan-500/30 bg-card p-8 shadow-glow sm:p-10 md:flex-row md:items-center md:justify-between">
+              <div className="flex gap-5">
+                <span className="inline-flex size-12 shrink-0 items-center justify-center rounded-2xl bg-navy-900 text-white dark:bg-white dark:text-navy-900">
+                  <HeartPulse className="size-6" />
+                </span>
+                <div>
+                  <h2 className="font-display text-2xl font-bold">
+                    Digital health for clinics, hospitals and NGOs
+                  </h2>
+                  <p className="mt-2 max-w-xl text-muted-foreground">
+                    Shared patient records with medicine tracking, and health
+                    education videos that providers send to patients by
+                    WhatsApp or email.
+                  </p>
+                </div>
+              </div>
+              <Button asChild variant="outline" size="lg" className="w-fit shrink-0">
+                <Link href="/digital-health">
+                  See health solutions <ArrowRight className="size-4" />
+                </Link>
+              </Button>
+            </div>
+          </Reveal>
         </div>
       </section>
 

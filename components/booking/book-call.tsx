@@ -19,6 +19,7 @@ const topics: Record<string, string> = {
   "care-plans": "Care Plans",
   websites: "a small business website",
   studio: "a custom software project",
+  health: "digital health solutions",
 };
 
 const expectations = [
