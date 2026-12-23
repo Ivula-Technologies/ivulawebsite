@@ -80,6 +80,7 @@ export const footerNav = {
   Company: [
     { title: "About Ivula", href: "/about" },
     { title: "Our work", href: "/work" },
+    { title: "Insights", href: "/insights" },
     { title: "Roadmap", href: "/roadmap" },
     { title: "Meet the founder", href: "/about#founder" },
     { title: "FAQ", href: "/contact#faq" },
