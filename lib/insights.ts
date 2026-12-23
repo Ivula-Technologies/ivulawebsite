@@ -93,7 +93,7 @@ export const insights: Insight[] = [
         heading: "In Kenya, protecting personal data is the law",
         paragraphs: [
           "Kenya's Data Protection Act, 2019 sets out how personal data must be handled, and requires organisations that process it to register with the Office of the Data Protection Commissioner [7][8].",
-          "Very small organisations, with annual turnover below KSh 5 million and fewer than ten employees, are exempt from registering. The exemption does not cover sectors such as health, education and financial services [8].",
+          "Very small organisations, with annual turnover below KSh 5 million and fewer than ten employees, are exempt from registering. The exemption does not cover a list of sectors that includes faith-based and religious institutions, health, education, hospitality and financial services, so a church or school must register whatever its size [8].",
         ],
         take: "Software for churches, clinics, schools and law firms holds exactly this kind of data. Access rules, an audit trail and tested backups belong in the first version, not in the fix after a breach.",
       },
