@@ -39,7 +39,9 @@ jobs:
   publish:
     # Commit the build to cpanel-deploy so cPanel can pull it. New commits on
     # top, never a force-push: cPanel's "Update from Remote" is a plain pull.
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    # Running the workflow by hand on main also publishes, e.g. to release an
+    # insights article whose publish date has arrived.
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:

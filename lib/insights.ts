@@ -67,7 +67,7 @@ export const insights: Insight[] = [
       {
         heading: "Pastors are already stretched",
         paragraphs: [
-          "In Lifeway Research's 2025 survey of 1,516 Protestant pastors, 57% said their role is frequently overwhelming, and 47% often feel the demands of ministry are greater than they can handle [4].",
+          "In Lifeway Research's 2025 survey of 1,516 evangelical and Black Protestant pastors in the US, 57% said their role is frequently overwhelming, and 47% often feel the demands of ministry are greater than they can handle [4].",
           "Pushpay's 2025 church technology report found that communication is the area leaders most want technology to improve, named by 51% of them [5]. In many churches, filling the Easter roster still means one person sending group texts and keeping track of the replies by hand.",
         ],
         take: "Every hour a pastor or administrator spends chasing volunteers is an hour not spent on people. That is the job we built Ivula Canopy to take off their desk: volunteers pick open slots from a link, get reminders, and the team is told when a spot opens up.",
@@ -335,7 +335,19 @@ export const insights: Insight[] = [
   },
 ];
 
-export const getInsight = (slug: string) => insights.find((i) => i.slug === slug);
+/** Today's date in East Africa Time (UTC+3), as YYYY-MM-DD. */
+const buildDayEAT = () => new Date(Date.now() + 3 * 60 * 60 * 1000).toISOString().slice(0, 10);
+
+/**
+ * Articles whose publish date has arrived, newest first. The site is a static
+ * export, so an article dated in the future stays hidden (off the index, the
+ * sitemap and its own page) until a build runs on or after that date.
+ */
+export const publishedInsights = insights
+  .filter((i) => i.published <= buildDayEAT())
+  .sort((a, b) => b.published.localeCompare(a.published));
+
+export const getInsight = (slug: string) => publishedInsights.find((i) => i.slug === slug);
 
 export const formatInsightDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", {

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { withShare } from "@/lib/seo";
 import { PageHero } from "@/components/shared/page-hero";
-import { formatInsightDate, insights } from "@/lib/insights";
+import { formatInsightDate, publishedInsights as insights } from "@/lib/insights";
 
 export const metadata: Metadata = withShare({
   title: "Insights",

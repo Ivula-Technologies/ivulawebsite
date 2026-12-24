@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { getProductSlugs } from "@/lib/products";
-import { insights } from "@/lib/insights";
+import { publishedInsights as insights } from "@/lib/insights";
 
 export const dynamic = "force-static";
 
