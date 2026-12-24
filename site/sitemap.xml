@@ -16,6 +16,11 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://www.ivulatechnologies.com/insights</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://www.ivulatechnologies.com/services</loc>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
@@ -92,6 +97,11 @@
 </url>
 <url>
 <loc>https://www.ivulatechnologies.com/products/wakilinivo</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://www.ivulatechnologies.com/insights/software-for-small-teams-2026</loc>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
