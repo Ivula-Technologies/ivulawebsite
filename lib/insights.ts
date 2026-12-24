@@ -37,6 +37,178 @@ export interface Insight {
 
 export const insights: Insight[] = [
   {
+    slug: "easter-volunteers-2027",
+    title: "More people are coming back. Is your volunteer team ready for Easter?",
+    description:
+      "Volunteering in America has bounced back, church attendance is rising and pastors are stretched. With Easter on 28 March 2027, here is what the latest data says about getting a volunteer team ready, with every source linked.",
+    published: "2027-01-04",
+    readingMinutes: 5,
+    tags: ["Churches", "Nonprofits", "Volunteers"],
+    intro: [
+      "Easter falls on 28 March in 2027. For most churches it is the busiest Sunday of the year: extra services, more first-time guests, and more volunteers needed at the door, in the kids' rooms and in the car park than on any ordinary week.",
+      "January is when that roster gets built, or does not. So we looked at the most recent research on volunteering and church life to see what churches and nonprofits are working with going into 2027. Every figure links to its source at the bottom of the page.",
+    ],
+    sections: [
+      {
+        heading: "Volunteering has bounced back",
+        paragraphs: [
+          "AmeriCorps and the US Census Bureau found that 75.7 million people, more than 28% of Americans, formally volunteered through an organisation between September 2022 and September 2023. That is about five percentage points above the historic low recorded in 2021 [1].",
+          "Those volunteers gave an estimated 4.99 billion hours, worth more than $167.2 billion [1]. More than half of Americans, 54%, also helped neighbours informally [2].",
+        ],
+        take: "The people are there. The hard part is asking them in a way that is easy to say yes to: a specific slot, a clear time, and a reminder before the day.",
+      },
+      {
+        heading: "Attendance is rising, so Sundays need more hands",
+        paragraphs: [
+          "Barna and Gloo's State of the Church research estimated weekly church attendance in the United States at 32% in early 2025, up from 28% in 2024 [3].",
+          "More people in the building is good news, and it is also more coffee to pour, more children to check in and more seats to find. A roster that just about worked last Easter may come up short this one.",
+        ],
+      },
+      {
+        heading: "Pastors are already stretched",
+        paragraphs: [
+          "In Lifeway Research's 2025 survey of 1,516 Protestant pastors, 57% said their role is frequently overwhelming, and 47% often feel the demands of ministry are greater than they can handle [4].",
+          "Pushpay's 2025 church technology report found that communication is the area leaders most want technology to improve, named by 51% of them [5]. In many churches, filling the Easter roster still means one person sending group texts and keeping track of the replies by hand.",
+        ],
+        take: "Every hour a pastor or administrator spends chasing volunteers is an hour not spent on people. That is the job we built Ivula Canopy to take off their desk: volunteers pick open slots from a link, get reminders, and the team is told when a spot opens up.",
+      },
+      {
+        heading: "A January checklist for Easter",
+        paragraphs: ["Twelve weeks is enough time if the work starts now."],
+        bullets: [
+          "List every Easter service and event, and every role each one needs, before asking anyone.",
+          "Ask for specific slots, not general help. \"Greeter, 9:00 to 10:30 on Easter Sunday\" gets more yeses than \"Can you serve at Easter?\"",
+          "Invite last year's volunteers first, then people who have started attending since.",
+          "Send reminders a week before and the day before, and give people an easy way to say they can no longer come.",
+          "After Easter, thank every volunteer by name. It is the cheapest way to make sure they say yes next year.",
+        ],
+      },
+    ],
+    closing:
+      "If your Easter roster still lives in a spreadsheet and a group chat, Ivula Canopy can help. Churches can try it free for 14 days with no card, and founding churches get 50% off for their first 12 months.",
+    references: [
+      {
+        title: "Volunteering and Civic Life in America: 2023 headline report",
+        publisher: "AmeriCorps",
+        date: "December 2024",
+        url: "https://americorps.gov/sites/default/files/document/2025-01/CEV2023_HeadlineReport_12192024_508.pdf",
+      },
+      {
+        title: "More than 75.7 million people volunteered in America, AmeriCorps reports",
+        publisher: "AmeriCorps",
+        date: "19 November 2024",
+        url: "https://americorps.gov/newsroom/press-release/more-757-million-people-volunteered-america-americorps-reports",
+      },
+      {
+        title: "New shifts in church engagement trends (State of the Church 2025)",
+        publisher: "Barna Group and Gloo",
+        date: "13 March 2025",
+        url: "https://gloo.com/press/releases/new-shifts-in-church-engagement-trends",
+      },
+      {
+        title: "Pastors remain committed to the pulpit",
+        publisher: "Lifeway Research",
+        date: "29 May 2025",
+        url: "https://news.lifeway.com/2025/05/29/pastors-remain-committed-to-the-pulpit/",
+      },
+      {
+        title: "Pushpay's 2025 State of Church Tech Report reveals digital tools are strengthening faith, fueling connection and shaping the future of ministry",
+        publisher: "Pushpay, via GlobeNewswire",
+        date: "30 April 2025",
+        url: "https://www.globenewswire.com/news-release/2025/04/30/3071371/0/en/Pushpay-s-2025-State-of-Church-Tech-Report-Reveals-Digital-Tools-are-Strengthening-Faith-Fueling-Connection-and-Shaping-the-Future-of-Ministry.html",
+      },
+    ],
+  },
+  {
+    slug: "freelancers-getting-paid-2027",
+    title: "Freelancers are earning more than ever. Getting paid on time is still the hard part.",
+    description:
+      "Independent work in the US is bigger than ever, yet most freelancers are paid late at least some of the time. Here is what the latest data and the new state laws say, and how a clear proposal and contract up front helps, with every source linked.",
+    published: "2027-01-04",
+    readingMinutes: 5,
+    tags: ["Freelancers", "Consultants", "Small business"],
+    intro: [
+      "January is when many freelancers and consultants line up the year's work: new clients, new proposals, new rates. It is also when last year's unpaid invoices are still sitting there.",
+      "We read the most recent research on independent work in the United States to see where freelancers stand going into 2027, and what helps them get paid. Every figure links to its source at the bottom of the page.",
+    ],
+    sections: [
+      {
+        heading: "Independent work is big, and growing",
+        paragraphs: [
+          "MBO Partners' 2025 State of Independence study counted more than 72 million Americans working independently, and 5.6 million independent professionals earning over $100,000 a year, 19% more than in 2024 [1].",
+          "Upwork's 2025 research found that 28% of US skilled knowledge workers, about 20 million people, now freelance, and that they earned a combined $1.5 trillion in 2024. Those who earn only through freelancing reported a median income of $85,000, against $80,000 for full-time employees [2].",
+        ],
+      },
+      {
+        heading: "Getting paid on time is not guaranteed",
+        paragraphs: [
+          "In Remote's 2025 contractor management research, 85% of freelancers said their invoices are paid late at least some of the time, and just over 21% are paid late, or not at all, more than half the time [3].",
+          "An analysis of invoices from more than 100,000 freelancers on the Bonsai platform, reported by MediaPost, found that 29% of freelance invoices were paid at least a day late [4].",
+        ],
+        take: "Late payment usually starts before the invoice. When scope, price, due dates and a deposit are agreed in writing before work begins, there is far less to argue about at the end.",
+      },
+      {
+        heading: "The law is starting to back written agreements",
+        paragraphs: [
+          "Since 28 August 2024, New York State's Freelance Isn't Free Act has required clients to give freelancers a written contract for work worth $800 or more over 120 days. The contract must set out the scope, the rate, how payment will be made and when it is due. Without a due date, payment is due within 30 days of the work being finished [5].",
+          "Illinois' Freelance Worker Protection Act, in force since 1 July 2024, sets the same kind of rules for work worth $500 or more in a 120-day period, with payment due within 30 days if the contract gives no date [6].",
+        ],
+        take: "Even where the law does not require it, a signed agreement with a clear due date is the strongest thing a freelancer can have when a payment is late.",
+      },
+      {
+        heading: "What helps freelancers get paid",
+        paragraphs: ["The same few habits come up again and again."],
+        bullets: [
+          "Put scope, price and payment terms in writing before any work starts, and get it signed.",
+          "Ask for a deposit up front. A client who pays a deposit has already committed.",
+          "Set a clear due date on every invoice. In New York and Illinois, 30 days is the fallback when none is agreed.",
+          "Follow up politely and early, a few days after sending, rather than waiting until payment is overdue.",
+          "Keep every proposal, contract and signature in one place, so the record is easy to find if there is a dispute.",
+        ],
+      },
+    ],
+    closing:
+      "We built ProposalKit for exactly this: one link where a client reads your proposal, signs the agreement and pays the deposit. If you would rather have something built for the way your business works, tell us about it.",
+    references: [
+      {
+        title: "MBO Partners by Beeline releases 15th annual State of Independence study",
+        publisher: "Beeline",
+        date: "9 September 2025",
+        url: "https://www.beeline.com/news/mbo-partners-by-beeline-releases-15th-annual-state-of-independence-study",
+      },
+      {
+        title: "Upwork study finds 1 in 4 U.S. skilled knowledge workers now work independently, generating $1.5 trillion in earnings",
+        publisher: "Upwork",
+        date: "23 April 2025",
+        url: "https://investors.upwork.com/news-releases/news-release-details/upwork-study-finds-1-4-us-skilled-knowledge-workers-now-work",
+      },
+      {
+        title: "Reversing late payment culture",
+        publisher: "Remote",
+        date: "19 February 2025",
+        url: "https://remote.com/blog/contractor-management/reversing-late-payment-culture",
+      },
+      {
+        title: "Payments to agencies and freelancers increasingly delayed",
+        publisher: "MediaPost",
+        date: "2 June 2026",
+        url: "https://mediapost.com/publications/article/415441/payments-to-agencies-freelancers-increasingly-del.html",
+      },
+      {
+        title: "Sen. Gounardes joins elected officials and advocates to celebrate implementation of his Freelance Isn't Free law",
+        publisher: "New York State Senate",
+        date: "28 August 2024",
+        url: "https://www.nysenate.gov/newsroom/press-releases/2024/andrew-gounardes/sen-gounardes-joins-elected-officials-advocates",
+      },
+      {
+        title: "Freelance Worker Protection Act takes effect",
+        publisher: "Illinois Department of Labor",
+        date: "9 July 2024",
+        url: "https://labor.illinois.gov/news/press-release.30201.html",
+      },
+    ],
+  },
+  {
     slug: "software-for-small-teams-2026",
     title: "Small teams, big paperwork: what the latest data says about software for churches, law firms and small businesses",
     description:
