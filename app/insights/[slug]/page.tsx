@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { PageHero } from "@/components/shared/page-hero";
-import { formatInsightDate, getInsight, insights } from "@/lib/insights";
+import { formatInsightDate, getInsight, publishedInsights as insights } from "@/lib/insights";
 import { cta, site } from "@/lib/site";
 
 interface PageProps {
