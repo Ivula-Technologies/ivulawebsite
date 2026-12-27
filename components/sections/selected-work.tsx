@@ -129,6 +129,7 @@ function ProjectCard({
 
 /** Client work, newest first. Ivula's own products live on /products. */
 const clientWork: Project["slug"][] = [
+  "acdo-west-kenya",
   "kisumu-health",
   "vemi-logistics",
   "sidai-embroidery",

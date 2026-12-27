@@ -29,6 +29,10 @@ import {
   FolderLock,
   CalendarClock,
   Fingerprint,
+  MessageCircle,
+  ShoppingBag,
+  Store,
+  Receipt,
 } from "lucide-react";
 import { site } from "@/lib/site";
 
@@ -187,7 +191,7 @@ export const products: Product[] = [
         icon: Building2,
         title: "Volunteer coordination",
         description:
-          "Group people into teams, ministries and committees with clear leaders.",
+          "Teams with clear leaders, shifts volunteers pick from a link, reminders, open-spot alerts, and one-click Easter and Christmas schedules.",
       },
       {
         icon: CalendarHeart,
@@ -448,8 +452,8 @@ export const products: Product[] = [
       },
       {
         icon: Smartphone,
-        title: "Staff, leave and the phone app",
-        description: "Leave with relievers, staff records and CPD, and an app that installs on any phone.",
+        title: "Staff, payroll and the phone app",
+        description: "Leave with relievers, staff records and CPD, recruitment and appraisals, monthly payroll with Kenyan tax tables and payslips, and an app that installs on any phone.",
       },
     ],
     steps: [
@@ -467,6 +471,81 @@ export const products: Product[] = [
       primaryHref: mailto("WakiliNivo early access"),
       secondaryLabel: "Visit wakilinivo.com",
       secondaryHref: "https://wakilinivo.com",
+    },
+  },
+  {
+    slug: "chatduka",
+    name: "ChatDuka",
+    fullName: "ChatDuka",
+    status: "early-access",
+    category: "Shops that sell on WhatsApp",
+    market: "Kenya first",
+    tagline:
+      "Answers your customers on WhatsApp in English or Swahili, takes the order, sends your M-Pesa details and puts the order on your board.",
+    headline: "Your shop already lives in WhatsApp. Now it runs there too.",
+    subhead:
+      "ChatDuka answers customers for you: prices, what is in stock, delivery fees. It takes the order, sends your M-Pesa details and puts the order on your board. You only step in when it asks. Selling services instead? It answers what each costs and takes the booking.",
+    accent: { from: "#ff4f1a", to: "#ffb020" },
+    icon: MessageCircle,
+    screenshot: "/screenshots/chatduka.webp",
+    domain: "chatduka.vercel.app",
+    priceFrom: "Early access",
+    plans: [],
+    pricingNote:
+      "Opening to a first group of shops in Kenya. Try the sample shop now, and tell us about your business to join.",
+    audienceTitle: "Built for businesses that sell through chat",
+    audiences: [
+      { icon: Store, label: "Shops and bakeries", pain: "Stop scrolling back through chats to find who ordered what, and who has paid." },
+      { icon: ShoppingBag, label: "Instagram and online sellers", pain: "Turn messages into orders with stock that goes down when something sells." },
+      { icon: CalendarClock, label: "Salons, classes and services", pain: "Answer what each service costs and take the booking, even after hours." },
+    ],
+    features: [
+      {
+        icon: MessageCircle,
+        title: "Replies in English and Swahili",
+        description: "Answers prices, stock and delivery questions, and understands \"mbili\" and \"tatu\" as well as \"two\" and \"three\".",
+      },
+      {
+        icon: FileText,
+        title: "Chats become orders",
+        description: "Every order lands on one board: new, awaiting payment, paid, out for delivery and delivered.",
+      },
+      {
+        icon: Wallet,
+        title: "M-Pesa payments matched",
+        description: "Payments are matched to the right order by amount, phone and name, or confirmed automatically from M-Pesa.",
+      },
+      {
+        icon: Receipt,
+        title: "One-tap replies",
+        description: "Order confirmation with your Till or Paybill, payment reminders, \"on the way\" and \"delivered\".",
+      },
+      {
+        icon: ShoppingBag,
+        title: "A catalogue link",
+        description: "Customers tap the items they want and order on WhatsApp with the message already typed.",
+      },
+      {
+        icon: Smartphone,
+        title: "A phone app for the owner",
+        description: "Run the shop from your phone. Orders made on the phone show on the website at once.",
+      },
+    ],
+    steps: [
+      { title: "Add your products", description: "Prices, stock and delivery fees, once." },
+      { title: "Let ChatDuka answer", description: "It replies to customers and takes orders on WhatsApp." },
+      { title: "Step in when it asks", description: "It hands the chat to you when a customer needs a person." },
+    ],
+    closing: {
+      title: "See ChatDuka answer a customer.",
+      body: "Chat with a sample bakery or salon as if you were a customer, and watch the order appear on the board.",
+      points: ["English and Swahili", "M-Pesa built in", "Web and phone app"],
+    },
+    cta: {
+      primaryLabel: "Try the sample shop",
+      primaryHref: "https://chatduka.vercel.app/try",
+      secondaryLabel: "Join early access",
+      secondaryHref: mailto("ChatDuka early access"),
     },
   },
 ];

@@ -20,6 +20,17 @@ export interface HomeApp {
 /** Apps we have built, newest first. */
 export const homeApps: HomeApp[] = [
   {
+    name: "ChatDuka",
+    kind: "Shops that sell on WhatsApp",
+    description:
+      "Answers customers on WhatsApp in English or Swahili, takes the order, sends the M-Pesa details and puts it on the shop's board. The owner only steps in when it asks.",
+    image: "/apps/chatduka.webp",
+    imageAlt: "ChatDuka shop counter for a sample bakery, with customer chats answered automatically (sample data)",
+    href: "https://chatduka.vercel.app/try",
+    linkLabel: "Try ChatDuka",
+    external: true,
+  },
+  {
     name: "Kisumu Mental Health Linkage",
     kind: "Health, Kisumu County",
     description:
@@ -45,7 +56,7 @@ export const homeApps: HomeApp[] = [
     name: "WakiliNivo",
     kind: "Law firms in Kenya",
     description:
-      "Clients, matters, the court diary, fee notes, M-Pesa receipts, client accounts, leave and a client portal in one system built for Kenyan practice. Built with a Kenyan law firm, its first client.",
+      "Clients, matters, the court diary, fee notes, M-Pesa receipts, client accounts, a client portal, and staff leave, appraisals and payroll in one system built for Kenyan practice. Built with a Kenyan law firm, its first client.",
     price: "Early access",
     image: "/apps/wakilinivo.webp",
     imageAlt: "WakiliNivo firm overview with open matters, today's diary, approvals and fees (sample data)",
