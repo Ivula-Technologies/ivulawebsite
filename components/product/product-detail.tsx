@@ -202,7 +202,9 @@ export function ProductDetail({ slug }: { slug: string }) {
         <div className="container-wide">
           <SectionHeading
             eyebrow={product.status === "coming-soon" ? "Launch pricing" : "Pricing"}
-            title={product.plans.length ? "Simple monthly plans" : "Pricing for your firm"}
+            title={product.plans.length
+                ? "Simple monthly plans"
+                : (product.pricingTitle ?? "Pricing for your firm")}
             description={product.pricingNote}
           />
           {product.plans.length > 0 && (

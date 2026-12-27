@@ -3,6 +3,8 @@ export type ProjectMediaKind = "dashboard" | "photo" | "portal" | "site";
 export interface Project {
   slug:
     | "canopy"
+    | "chatduka"
+    | "acdo-west-kenya"
     | "kisumu-health"
     | "vemi-logistics"
     | "sidai-embroidery"
@@ -57,6 +59,24 @@ export const projects: readonly Project[] = [
       "Live in production with self-serve sign-up and a 14-day free trial.",
   },
   {
+    slug: "chatduka",
+    eyebrow: "Ivula product",
+    title: "ChatDuka",
+    description:
+      "The counter behind a WhatsApp shop. ChatDuka answers customers in English or Swahili, takes the order, sends the M-Pesa details and puts the order on the shop's board.",
+    href: "https://chatduka.vercel.app/try",
+    domain: "chatduka.vercel.app",
+    media: "/projects/chatduka.webp",
+    mediaAlt: "ChatDuka shop counter for a sample bakery, with customer chats answered automatically",
+    mediaKind: "dashboard",
+    tags: ["Product", "WhatsApp", "M-Pesa"],
+    challenge:
+      "Small shops and service businesses sell through WhatsApp and Instagram messages, and lose orders and payments in long chats.",
+    solution:
+      "Replies to customers in English or Swahili, turns chats into orders, matches M-Pesa payments, a catalogue link customers order from, and a phone app for the owner.",
+    outcome: "Try it with a sample bakery or salon at chatduka.vercel.app/try.",
+  },
+  {
     slug: "kisumu-health",
     eyebrow: "Health referral app with AI",
     title: "Kisumu Mental Health Linkage",
@@ -94,15 +114,33 @@ export const projects: readonly Project[] = [
       "Built and in testing with shippers and carriers before launch.",
   },
   {
+    slug: "acdo-west-kenya",
+    eyebrow: "Nonprofit website",
+    title: "ACDO West Kenya",
+    description:
+      "A rebuilt website for the Adventist Community Development Organization in West Kenya, which supports communities in Kisumu, Homa Bay, Nyamira, Vihiga and Migori counties.",
+    href: "https://ivula-technologies.github.io/acdo/",
+    domain: "ivula-technologies.github.io/acdo",
+    media: "/projects/acdo-west-kenya.webp",
+    mediaAlt: "ACDO West Kenya homepage with the headline Building Resilient Communities",
+    mediaKind: "site",
+    tags: ["Website", "Nonprofit", "Donations"],
+    challenge:
+      "The organisation's old site was hard to update, and its source code and photos had to be recovered before anything could change.",
+    solution:
+      "A fast new site with the organisation's focus areas, team, contact details and a clear way to support the work, with all page text kept in one place for easy edits.",
+    outcome: "Rebuilt, with a preview online ahead of launch on the organisation's own domain.",
+  },
+  {
     slug: "sidai-embroidery",
     eyebrow: "Embroidery studio website",
-    title: "Sidai Embroidery",
+    title: "Sidai Branding Solutions",
     description:
-      "A five-page website for an embroidery studio in Narok that stitches names, logos and messages on Maasai fleece blankets, school badges, hotel linen and branded wear.",
+      "A website for a branding and embroidery studio in Narok that stitches names, logos and messages on Maasai fleece blankets, school badges, hotel linen and branded wear.",
     href: "https://sidai-embroidery.vercel.app/",
     domain: "sidai-embroidery.vercel.app",
     media: "/projects/sidai-embroidery.webp",
-    mediaAlt: "Sidai Embroidery homepage with the headline Names, logos and messages, stitched to last",
+    mediaAlt: "Sidai Branding Solutions homepage with the headline Names, logos and messages, stitched to last",
     mediaKind: "site",
     tags: ["Website", "Workshop videos", "WhatsApp orders"],
     challenge:
