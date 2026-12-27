@@ -115,6 +115,8 @@ export interface Product {
   priceFrom: string;
   plans: ProductPlan[];
   pricingNote: string;
+  /** Pricing heading when there are no plans yet. Defaults to "Pricing for your firm". */
+  pricingTitle?: string;
   audienceTitle: string;
   audiences: ProductAudience[];
   features: ProductFeature[];
@@ -491,6 +493,7 @@ export const products: Product[] = [
     domain: "chatduka.vercel.app",
     priceFrom: "Early access",
     plans: [],
+    pricingTitle: "Pricing for your business",
     pricingNote:
       "Opening to a first group of shops in Kenya. Try the sample shop now, and tell us about your business to join.",
     audienceTitle: "Built for businesses that sell through chat",
